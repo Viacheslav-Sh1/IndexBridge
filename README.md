@@ -573,4 +573,5 @@ API Key: your PROXY_API_KEY
 
 ## License
 
-MIT License (c) 2026 Viacheslav-Sh1
+GNU AGPL-3.0 or later, see the `LICENSE` file. Copyright (C) 2026 Viacheslav-Sh1.
+If you modify this project and let users interact with it over a network, you must offer them the source code of your version.
